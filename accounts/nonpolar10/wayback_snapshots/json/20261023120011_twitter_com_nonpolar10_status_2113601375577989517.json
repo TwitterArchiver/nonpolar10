@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1390592139193556992",
+    "conversation_id": "2113601375577989517",
+    "created_at": "2026-10-23T12:00:11.000Z",
+    "display_text_range": [
+      0,
+      142
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T13:00:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113601375577989517"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2113601375577989517",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "渐渐对这种作为现实的“孤独”缺乏体感，即便只是在脑海中，很多时候也想不起来使用这样的词语来对境况做出描述，到头来就只有一种淡淡的，像是与包括自己在内的任何什么都不相交会的感觉，各种事情虽然还能凭着惯性与技术勉强做到，却越来越陌生，也像是就要做不到了。\n\n如同从活物到一具尸体的变异感。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1390592139193556992",
+        "conversation_id": "2113601375577989517",
+        "created_at": "2026-10-23T12:00:11.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T13:00:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113601375577989517"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113601375577989517",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "渐渐对这种作为现实的“孤独”缺乏体感，即便只是在脑海中，很多时候也想不起来使用这样的词语来对境况做出描述，到头来就只有一种淡淡的，像是与包括自己在内的任何什么都不相交会的感觉，各种事情虽然还能凭着惯性与技术勉强做到，却越来越陌生，也像是就要做不到了。\n\n如同从活物到一具尸体的变异感。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-05-07T09:01:17.000Z",
+        "description": "半途而废的天坑领域学术奴工，不知有几年活头的过期文学少女。生于语言中，死在沉默里，词语的肉身，症候性的非实存。昨日路过的黑猫🐈‍⬛，偶尔微笑的小幽灵，一小丛苔藓。",
+        "id": "1390592139193556992",
+        "is_identity_verified": false,
+        "location": "边界的宽度",
+        "most_recent_tweet_id": "2113601375577989517",
+        "name": "nønpolar",
+        "pinned_tweet_id": "1959677761330754035",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1390592139193556992/1779901767",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078272283425349632/WOTCFfxQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 156,
+          "following_count": 296,
+          "like_count": 2122,
+          "listed_count": 1,
+          "media_count": 138,
+          "tweet_count": 1653
+        },
+        "url": "",
+        "username": "nonpolar10",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

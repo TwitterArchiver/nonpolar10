@@ -1,0 +1,180 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1390592139193556992",
+    "conversation_id": "2121370658987003985",
+    "created_at": "2026-11-13T22:32:32.000Z",
+    "display_text_range": [
+      0,
+      144
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T23:32:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121370658987003985"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/nonpolar10/sta…",
+          "end": 168,
+          "expanded_url": "https://twitter.com/nonpolar10/status/2119777539774361911",
+          "start": 145,
+          "url": "https://t.co/DFB5tFZ7X3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121370658987003985",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119777539774361911",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "所有这些被意识为一个症状的系列而得到反思差不多只有8年，但似乎自己全部的记忆似乎都是围绕着那些更原初的遭遇和“选择”被组织，以至于所有东西看起来都像是症状的原因和部分体现，混杂着荒谬而强硬的“现实性”。\n\n症状可能包含奇异或病态的体验，但并不对立于所谓“正常”，甚至不能被视为谱系的边缘。 https://t.co/DFB5tFZ7X3"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1390592139193556992",
+        "conversation_id": "2121370658987003985",
+        "created_at": "2026-11-13T22:32:32.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T23:32:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121370658987003985"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/nonpolar10/sta…",
+              "end": 168,
+              "expanded_url": "https://twitter.com/nonpolar10/status/2119777539774361911",
+              "start": 145,
+              "url": "https://t.co/DFB5tFZ7X3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121370658987003985",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119777539774361911",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "所有这些被意识为一个症状的系列而得到反思差不多只有8年，但似乎自己全部的记忆似乎都是围绕着那些更原初的遭遇和“选择”被组织，以至于所有东西看起来都像是症状的原因和部分体现，混杂着荒谬而强硬的“现实性”。\n\n症状可能包含奇异或病态的体验，但并不对立于所谓“正常”，甚至不能被视为谱系的边缘。 https://t.co/DFB5tFZ7X3"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1390592139193556992",
+        "conversation_id": "2119777539774361911",
+        "created_at": "2026-11-09T13:02:03.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T14:02:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119777539774361911"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119777539774361911",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 67,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "a very strange time in my life"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-05-07T09:01:17.000Z",
+        "description": "半途而废的天坑领域学术耗材，不知有几年活头的过期文学少女。生于语言中，死在沉默里，词语的肉身，症候性的非实存。昨日路过的黑猫🐈‍⬛，偶尔微笑的小幽灵，一小丛苔藓。",
+        "id": "1390592139193556992",
+        "is_identity_verified": false,
+        "location": "边界的宽度",
+        "most_recent_tweet_id": "2121370658987003985",
+        "name": "nønpolar",
+        "pinned_tweet_id": "1959677761330754035",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1390592139193556992/1779901767",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078272283425349632/WOTCFfxQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 156,
+          "following_count": 294,
+          "like_count": 2139,
+          "listed_count": 1,
+          "media_count": 138,
+          "tweet_count": 1663
+        },
+        "url": "",
+        "username": "nonpolar10",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

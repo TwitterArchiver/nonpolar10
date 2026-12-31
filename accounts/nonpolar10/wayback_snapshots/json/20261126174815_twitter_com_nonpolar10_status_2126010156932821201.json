@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1390592139193556992",
+    "conversation_id": "2126010156932821201",
+    "created_at": "2026-11-26T17:48:15.000Z",
+    "display_text_range": [
+      0,
+      147
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T18:48:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126010156932821201"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2126010156932821201",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "为了他人，要拒绝彼此。\n为了彼此，也拒绝他人。\n嫉妒，作为公允和普遍，\n羞耻，成为孤独和矜持，\n又一扇窄门，\n受祝与应许的幸福。\n\n又如稚童于决裂之亲，\n不需要的调和，不可能的偏爱。\n有别者与多余者，\n所有的脸与名字，无私又或私无。\n\n或作无语言的野兽，\n温暖而柔软的毛发，\n如浪，只被风拂动。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1390592139193556992",
+        "conversation_id": "2126010156932821201",
+        "created_at": "2026-11-26T17:48:15.000Z",
+        "display_text_range": [
+          0,
+          147
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T18:48:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126010156932821201"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126010156932821201",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "为了他人，要拒绝彼此。\n为了彼此，也拒绝他人。\n嫉妒，作为公允和普遍，\n羞耻，成为孤独和矜持，\n又一扇窄门，\n受祝与应许的幸福。\n\n又如稚童于决裂之亲，\n不需要的调和，不可能的偏爱。\n有别者与多余者，\n所有的脸与名字，无私又或私无。\n\n或作无语言的野兽，\n温暖而柔软的毛发，\n如浪，只被风拂动。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-05-07T09:01:17.000Z",
+        "description": "昨日路过的黑猫🐈‍⬛，偶尔微笑的小幽灵，又或者，一丛苔藓。",
+        "id": "1390592139193556992",
+        "is_identity_verified": false,
+        "location": "边界的宽度",
+        "most_recent_tweet_id": "2126010156932821201",
+        "name": "nønpolar",
+        "pinned_tweet_id": "1959677761330754035",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1390592139193556992/1779901767",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078272283425349632/WOTCFfxQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 155,
+          "following_count": 292,
+          "like_count": 2163,
+          "listed_count": 1,
+          "media_count": 138,
+          "tweet_count": 1664
+        },
+        "url": "",
+        "username": "nonpolar10",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

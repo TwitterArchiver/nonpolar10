@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1390592139193556992",
+    "conversation_id": "2120885022110683247",
+    "created_at": "2026-11-12T14:22:48.000Z",
+    "display_text_range": [
+      0,
+      146
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T15:22:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120885022110683247"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2120885022110683247",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "在电子阅读中使用鼠标滚轮代替点击实现翻页类似的功能时，运动神经仿佛处于一种动作延续才能满足的焦渴，是另一部分“在当下”之意识的折冲。\n\n必须细致地克服惯性，原本熟悉“顿挫”不见了，动作的“流化”，如同在其他“轮子”上的感觉，被“推挤”着，疾驰才更易平衡，却也总是伴随着一种制动的焦虑而紧绷着。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1390592139193556992",
+        "conversation_id": "2120885022110683247",
+        "created_at": "2026-11-12T14:22:48.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T15:22:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120885022110683247"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120885022110683247",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "在电子阅读中使用鼠标滚轮代替点击实现翻页类似的功能时，运动神经仿佛处于一种动作延续才能满足的焦渴，是另一部分“在当下”之意识的折冲。\n\n必须细致地克服惯性，原本熟悉“顿挫”不见了，动作的“流化”，如同在其他“轮子”上的感觉，被“推挤”着，疾驰才更易平衡，却也总是伴随着一种制动的焦虑而紧绷着。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-05-07T09:01:17.000Z",
+        "description": "半途而废的天坑领域学术耗材，不知有几年活头的过期文学少女。生于语言中，死在沉默里，词语的肉身，症候性的非实存。昨日路过的黑猫🐈‍⬛，偶尔微笑的小幽灵，一小丛苔藓。",
+        "id": "1390592139193556992",
+        "is_identity_verified": false,
+        "location": "边界的宽度",
+        "most_recent_tweet_id": "2120885022110683247",
+        "name": "nønpolar",
+        "pinned_tweet_id": "1959677761330754035",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1390592139193556992/1779901767",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078272283425349632/WOTCFfxQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 156,
+          "following_count": 294,
+          "like_count": 2136,
+          "listed_count": 1,
+          "media_count": 138,
+          "tweet_count": 1662
+        },
+        "url": "",
+        "username": "nonpolar10",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
